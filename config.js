@@ -1,0 +1,1 @@
+window.YOOZZ_ENV={demo:true, ai:{endpoint:'/api/proxy'}};

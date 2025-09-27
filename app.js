@@ -1,0 +1,1 @@
+console.log('Yoozz 004 demo');
